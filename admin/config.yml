@@ -1,0 +1,90 @@
+backend:
+  name: github
+  repo: neoonova333-ship-it/oozemco-landing-page   # اسم المستخدم/اسم المستودع
+  branch: main
+  base_url: https://oozemco.com                    # دومين موقعك على Cloudflare
+  auth_endpoint: api/auth                          # يطابق functions/api/auth.js
+
+site_url: https://oozemco.com
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+locale: ar
+
+collections:
+  - name: "products"
+    label: "المنتجات"
+    files:
+      - name: "products"
+        label: "قوائم المنتجات"
+        file: "content/products.json"
+        fields:
+          # العناية الشخصية: مجموعات بعدد غير محدود، ولكل مجموعة حتى 30 منتج
+          - label: "العناية الشخصية — المجموعات"
+            name: "care"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "اسم المجموعة (عربي)", name: "title", widget: "string" }
+              - { label: "اسم المجموعة (English)", name: "title_en", widget: "string", required: false }
+              - { label: "إظهار المجموعة في الموقع", name: "visible", widget: "boolean", default: true }
+              - label: "رسالة ترويجية عائمة (تحت المجموعة)"
+                name: "promo"
+                widget: "object"
+                required: false
+                fields: &pm
+                  - { label: "تفعيل الرسالة", name: "on", widget: "boolean", default: false }
+                  - { label: "نص الرسالة (عربي)", name: "text", widget: "string", required: false }
+                  - { label: "نص الرسالة (English)", name: "text_en", widget: "string", required: false }
+              - label: "منتجات المجموعة (حتى 30)"
+                name: "items"
+                widget: "list"
+                max: 30
+                required: false
+                summary: "{{fields.name}}"
+                fields: &pf [
+                  { label: "اسم المنتج (عربي)", name: "name", widget: "string" },
+                  { label: "اسم المنتج (English)", name: "name_en", widget: "string", required: false },
+                  { label: "وصف مختصر (عربي)", name: "desc", widget: "string", required: false },
+                  { label: "وصف مختصر (English)", name: "desc_en", widget: "string", required: false },
+                  { label: "صورة المنتج", name: "image", widget: "image", required: false },
+                  { label: "السعر الأساسي (ج.م)", name: "price", widget: "number", value_type: "int", min: 0 },
+                  { label: "سعر الخصم (ج.م)", name: "sale", widget: "number", value_type: "int", min: 0, required: false },
+                  { label: "الأكثر مبيعاً", name: "best", widget: "boolean", default: false },
+                  { label: "إظهار المنتج في الموقع", name: "visible", widget: "boolean", default: true }
+                ]
+          - label: "العناية المنزلية (حتى 30 منتج)"
+            name: "hygiene"
+            widget: "list"
+            max: 30
+            summary: "{{fields.name}}"
+            fields: *pf
+          - label: "العناية المنزلية — رسالة ترويجية عائمة"
+            name: "hygiene_promo"
+            widget: "object"
+            required: false
+            fields: *pm
+          - label: "العناية بالسيارات (حتى 30 منتج)"
+            name: "auto"
+            widget: "list"
+            max: 30
+            summary: "{{fields.name}}"
+            fields: *pf
+          - label: "العناية بالسيارات — رسالة ترويجية عائمة"
+            name: "auto_promo"
+            widget: "object"
+            required: false
+            fields: *pm
+
+  - name: "settings"
+    label: "إعدادات الموقع"
+    files:
+      - name: "hero"
+        label: "الصفحة الرئيسية (الهيرو)"
+        file: "content/settings.json"
+        fields:
+          - label: "صورة الهيرو"
+            name: "hero_image"
+            widget: "image"
+            required: false
+            hint: "مقاس مقترح 1200×1200 بكسل PNG أو WebP بخلفية شفافة (أقل من 500KB). أي صورة تُعرض كاملة بدون قص أو تشويه. اتركها فارغة لعرض الزجاجة الافتراضية."

@@ -1,0 +1,192 @@
+{
+ "care": [
+  {
+   "title": "مجموعة غسول الجسم",
+   "title_en": "Body Wash Collection",
+   "visible": true,
+   "items": [
+    {
+     "name": "فونكس آيس",
+     "name_en": "VonyxIce",
+     "desc": "",
+     "desc_en": "",
+     "price": 163,
+     "sale": 150,
+     "best": false,
+     "visible": true
+    },
+    {
+     "name": "آيس كان",
+     "name_en": "IceCane",
+     "desc": "",
+     "desc_en": "",
+     "price": 163,
+     "sale": 150,
+     "best": false,
+     "visible": true
+    },
+    {
+     "name": "لافلفي",
+     "name_en": "Lavelvi",
+     "desc": "",
+     "desc_en": "",
+     "price": 163,
+     "sale": 150,
+     "best": false,
+     "visible": true
+    },
+    {
+     "name": "فيني",
+     "name_en": "Vini",
+     "desc": "",
+     "desc_en": "",
+     "price": 163,
+     "sale": 150,
+     "best": false,
+     "visible": true
+    }
+   ],
+   "promo": {
+    "on": true,
+    "text": "اسأل عن هديتك عند الشراء من مجموعة غسول الجسم",
+    "text_en": "Ask about your gift when you buy from the Body Wash Collection"
+   }
+  },
+  {
+   "title": "مجموعة غسول اليد",
+   "title_en": "Hand Wash Collection",
+   "visible": true,
+   "items": [],
+   "promo": {
+    "on": false,
+    "text": "",
+    "text_en": ""
+   }
+  }
+ ],
+ "hygiene": [
+  {
+   "name": "فيروز منعم ملابس",
+   "name_en": "Firooz Fabric Softener",
+   "price": 85,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  },
+  {
+   "name": "أوزي باور جل",
+   "name_en": "Ozzy Power Gel",
+   "price": 70,
+   "sale": 0,
+   "best": true,
+   "visible": true
+  },
+  {
+   "name": "Rovee",
+   "name_en": "Rovee",
+   "desc": "منعم ومكيّف للأقمشة",
+   "desc_en": "Fabric Softener & Conditioner",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  },
+  {
+   "name": "Ozell",
+   "name_en": "Ozell",
+   "desc": "منظف جل",
+   "desc_en": "Gel Detergent",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  },
+  {
+   "name": "Saff",
+   "name_en": "Saff",
+   "desc": "سائل غسيل الأطباق",
+   "desc_en": "Dishwashing Liquid",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  },
+  {
+   "name": "Zealer",
+   "name_en": "Zealer",
+   "desc": "منظف متعدد الاستخدامات برغوة مكثفة",
+   "desc_en": "Hyper Foam Multi-purpose Cleaner",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  },
+  {
+   "name": "Rofa",
+   "name_en": "Rofa",
+   "desc": "معطر جو",
+   "desc_en": "Air Freshener",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  },
+  {
+   "name": "Derv",
+   "name_en": "Derv",
+   "desc": "مطهر ومعقم عام",
+   "desc_en": "General Antiseptic & Disinfectant",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  },
+  {
+   "name": "منتج جديد قريباً",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  },
+  {
+   "name": "منتج جديد قريباً",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  }
+ ],
+ "auto": [
+  {
+   "name": "منتج جديد قريباً",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  },
+  {
+   "name": "منتج جديد قريباً",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  },
+  {
+   "name": "منتج جديد قريباً",
+   "price": 0,
+   "sale": 0,
+   "best": false,
+   "visible": true
+  }
+ ],
+ "hygiene_promo": {
+  "on": false,
+  "text": "",
+  "text_en": ""
+ },
+ "auto_promo": {
+  "on": false,
+  "text": "",
+  "text_en": ""
+ }
+}
