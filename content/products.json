@@ -66,12 +66,14 @@
   ],
   "hygiene": [
     {
-      "name": "فيروز منعم ملابس",
-      "name_en": "Firooz Fabric Softener",
+      "name": "روفل باور جل للملابس السوداء والداكنة – شرقي",
+      "name_en": "Rovell Power Gel Dark Garments – Oriental",
       "price": 85,
       "sale": 0,
       "best": false,
-      "visible": true
+      "visible": true,
+      "desc": "تركيبة مخصصة للملابس السوداء والداكنة بعطر شرقي فاخر، لنظافة فائقة بدون رغوة زائدة. تناسب الغسالات الأوتوماتيك وفوق الأوتوماتيك، وعبوة 2 لتر تعادل 4 كجم مسحوق.  يعادل 4 كجم مسحوق أوتوماتيك فوق أوتوماتيك بدون رغوة نظافة فائقة 2 لتر",
+      "desc_en": "A formula made for black and dark garments with a rich oriental scent, delivering ultra-clean results without excess foam. Works in automatic and top load machines; one 2 L bottle equals 4 kg of powder.  Equals 4 kg Powder Automatic Top Load Machines No Foam Ultra Clean 2 L"
     },
     {
       "name": "أوزي باور جل",
@@ -82,10 +84,7 @@
       "visible": true
     },
     {
-      "name": "روفي",
-      "name_en": "Rovee",
-      "desc": "منعم ومكيّف للأقمشة",
-      "desc_en": "Fabric Softener & Conditioner",
+      "name": "منتج جديد قريباً",
       "price": 0,
       "sale": 0,
       "best": false,
@@ -96,6 +95,16 @@
       "name_en": "Rovell",
       "desc": "اوتوماتيك باورجل ",
       "desc_en": " Automatic Power Gel Detergent ",
+      "price": 0,
+      "sale": 0,
+      "best": false,
+      "visible": true
+    },
+    {
+      "name": "روفي",
+      "name_en": "Rovee",
+      "desc": "منعم ومكيّف للأقمشة",
+      "desc_en": "Fabric Softener & Conditioner",
       "price": 0,
       "sale": 0,
       "best": false,
@@ -149,11 +158,11 @@
       "visible": true
     },
     {
-      "name": "منتج جديد قريباً",
-      "price": 0,
-      "sale": 0,
       "best": false,
-      "visible": true
+      "visible": true,
+      "name": "rovell",
+      "name_en": "rovell",
+      "price": 180
     }
   ],
   "hygiene_promo": {
