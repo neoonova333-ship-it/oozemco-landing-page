@@ -77,7 +77,7 @@
       "name_en": "Rovell Power Gel Dark Garments – Oriental"
     },
     {
-      "best": true,
+      "best": false,
       "sale": 140,
       "price": 183,
       "name": "روفل باور جل أوتوماتيك نضارة آسرة",
@@ -88,11 +88,15 @@
       "name_en": "Rovell Automatic Power Gel Catchy Freshness"
     },
     {
-      "name": "منتج جديد قريباً",
-      "price": 0,
-      "sale": 0,
       "best": false,
-      "visible": true
+      "sale": 0,
+      "price": 0,
+      "name": "روفل باور جل فوق أوتوماتيك نضارة الشرق",
+      "desc": "عطرشرقي دافئ يمنح ملابسك البيضاء والملونة نظافة فائقة - فوق أوتوماتيك والغسالات العادية - عبوة 2 لتر تعادل 4 كجم مسحوق.",
+      "visible": true,
+      "desc_en": "A warm oriental fragrance that leaves whites and colors ultra clean - Top load and regular washing machines - One 2 L bottle equals 4 kg of powder.",
+      "image": "/images/uploads/rovell-oriental-fresheness.jpg",
+      "name_en": "Rovell Power Gel Oriental Freshness"
     },
     {
       "name": "روفل  ",
