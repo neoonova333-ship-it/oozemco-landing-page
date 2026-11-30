@@ -81,7 +81,7 @@
       "name_en": "Rovell Power Gel",
       "price": 183,
       "sale": 140,
-      "best": true,
+      "best": false,
       "visible": true,
       "image": "/images/uploads/rovell-dark-6.jpg"
     },
