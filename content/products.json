@@ -77,12 +77,13 @@
       "name_en": "Rovell Power Gel Dark Garments – Oriental"
     },
     {
-      "name": "أوزي باور جل",
-      "name_en": "Ozzy Power Gel",
-      "price": 70,
-      "sale": 0,
+      "name": "باور جل",
+      "name_en": "Rovell Power Gel",
+      "price": 183,
+      "sale": 140,
       "best": true,
-      "visible": true
+      "visible": true,
+      "image": "/images/uploads/rovell-dark-6.jpg"
     },
     {
       "name": "منتج جديد قريباً",
