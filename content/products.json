@@ -17,34 +17,37 @@
           "name_en": "VonyxIce"
         },
         {
+          "best": false,
+          "sale": 150,
+          "price": 163,
           "name": "آيس كان",
-          "name_en": "IceCane",
           "desc": "",
+          "visible": true,
           "desc_en": "",
-          "price": 163,
-          "sale": 150,
-          "best": false,
-          "visible": true
+          "image": "/images/uploads/icecane.jpg",
+          "name_en": "IceCane"
         },
         {
+          "best": false,
+          "sale": 150,
+          "price": 163,
           "name": "لافلفي",
-          "name_en": "Lavelvi",
           "desc": "",
+          "visible": true,
           "desc_en": "",
-          "price": 163,
-          "sale": 150,
-          "best": false,
-          "visible": true
+          "image": "/images/uploads/lavelvi.jpg",
+          "name_en": "Lavelvi"
         },
         {
-          "name": "فيني",
-          "name_en": "Vini",
-          "desc": "",
-          "desc_en": "",
-          "price": 163,
-          "sale": 150,
           "best": false,
-          "visible": true
+          "sale": 150,
+          "price": 163,
+          "name": "فيني",
+          "desc": "",
+          "visible": true,
+          "desc_en": "",
+          "image": "/images/uploads/vini.jpg",
+          "name_en": "Vini"
         }
       ],
       "promo": {
@@ -122,14 +125,23 @@
       "name_en": "Rovee Fabric Softener & Conditioner"
     },
     {
-      "name": "Saff",
-      "name_en": "Saff",
-      "desc": "سائل غسيل الأطباق",
-      "desc_en": "Dishwashing Liquid",
-      "price": 0,
-      "sale": 0,
       "best": false,
-      "visible": true
+      "sale": 0,
+      "price": 0,
+      "name": "صاف الترا باور سائل غسيل الأطباق",
+      "desc": "",
+      "visible": true,
+      "desc_en": "",
+      "image": "/images/uploads/saff-ultra-power.jpg",
+      "name_en": " Saff Ultra Power Dishwashing Liquid"
+    },
+    {
+      "best": false,
+      "visible": true,
+      "name": "صاف سائل غسيل الأطباق  للبشره الحساسه",
+      "name_en": "Saff  Sensitive skin",
+      "price": 180,
+      "image": "/images/uploads/saff-senseitive-skin.jpg"
     },
     {
       "name": "Zealer",
@@ -167,13 +179,6 @@
       "sale": 0,
       "best": false,
       "visible": true
-    },
-    {
-      "best": false,
-      "visible": true,
-      "name": "rovell",
-      "name_en": "rovell",
-      "price": 180
     }
   ],
   "hygiene_promo": {
