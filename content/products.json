@@ -111,14 +111,15 @@
       "name_en": "Rovell Power Gel Lavender Freshness"
     },
     {
-      "name": "روفي",
-      "name_en": "Rovee",
-      "desc": "منعم ومكيّف للأقمشة",
-      "desc_en": "Fabric Softener & Conditioner",
-      "price": 0,
-      "sale": 0,
       "best": false,
-      "visible": true
+      "sale": 0,
+      "price": 0,
+      "name": "روفي",
+      "desc": "منعم ومكيّف للأقمشة",
+      "visible": true,
+      "desc_en": "Fabric Softener & Conditioner",
+      "image": "/images/uploads/rvee.jpg",
+      "name_en": "Rovee"
     },
     {
       "name": "Saff",
