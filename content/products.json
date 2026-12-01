@@ -69,23 +69,23 @@
       "best": false,
       "sale": 140,
       "price": 183,
-      "name": "روفل باور جل للملابس السوداء والداكنة – شرقي",
-      "desc": " اوتوماتيك وفوق اوتوماتيك - عبوة 2 لتر تعادل 4 كجم مسحوق",
-      "visible": true,
-      "desc_en": "Automatic &Top load machines - one 2 L bottle equals 4 kg of powder",
-      "image": "/images/uploads/rovell-dark-7.jpg",
-      "name_en": "Rovell Power Gel Dark Garments – Oriental"
-    },
-    {
-      "best": false,
-      "sale": 140,
-      "price": 183,
       "name": "روفل باور جل أوتوماتيك نضارة آسرة",
       "desc": " جل أوتوماتيك مركّز بقوة تنظيف عالية للأبيض والألوان - عبوة 2 لتر واحدة تعادل 4 كجم من المسحوق",
       "visible": true,
       "desc_en": " A concentrated Automatic power gel for whites and colors - One 2 L bottle equals 4 kg of Powder",
       "image": "/images/uploads/rovell-automatic-power-gel.jpg",
       "name_en": "Rovell Automatic Power Gel Catchy Freshness"
+    },
+    {
+      "best": false,
+      "sale": 140,
+      "price": 183,
+      "name": "روفل باور جل للملابس السوداء والداكنة – شرقي",
+      "desc": " اوتوماتيك وفوق اوتوماتيك - عبوة 2 لتر تعادل 4 كجم مسحوق",
+      "visible": true,
+      "desc_en": "Automatic &Top load machines - one 2 L bottle equals 4 kg of powder",
+      "image": "/images/uploads/rovell-dark-7.jpg",
+      "name_en": "Rovell Power Gel Dark Garments – Oriental"
     },
     {
       "best": false,
@@ -99,14 +99,15 @@
       "name_en": "Rovell Power Gel Oriental Freshness"
     },
     {
-      "name": "روفل  ",
-      "name_en": "Rovell",
-      "desc": "اوتوماتيك باورجل ",
-      "desc_en": " Automatic Power Gel Detergent ",
-      "price": 0,
-      "sale": 0,
       "best": false,
-      "visible": true
+      "sale": 0,
+      "price": 0,
+      "name": "روفل باور جل فوق أوتوماتيك  نضارة اللافندر",
+      "desc": "عبير اللافندر الهادئ مع قوة تنظيف عالية للأبيض والألوان - فوق أوتوماتيك والغسالات العادية - عبوة 2 لتر تعادل 4 كجم مسحوق.",
+      "visible": true,
+      "desc_en": "A calming lavender fragrance with high cleaning power for whites and colors - Top load and regular washing machines - One 2 L bottle equals 4 kg of powder.",
+      "image": "/images/uploads/rovell-lavender.jpg",
+      "name_en": "Rovell Power Gel Lavender Freshness"
     },
     {
       "name": "روفي",
