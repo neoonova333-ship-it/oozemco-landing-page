@@ -144,24 +144,26 @@
       "image": "/images/uploads/saff-senseitive-skin.jpg"
     },
     {
-      "name": "Zealer",
-      "name_en": "Zealer",
-      "desc": "منظف متعدد الاستخدامات برغوة مكثفة",
-      "desc_en": "Hyper Foam Multi-purpose Cleaner",
-      "price": 0,
-      "sale": 0,
       "best": false,
-      "visible": true
+      "sale": 0,
+      "price": 0,
+      "name": "زيلر فاير منظف متعدد الاستخدامات برغوة مكثفة",
+      "desc": "منظف متعدد الاستخدامات برغوة مكثفة",
+      "visible": true,
+      "desc_en": "Hyper Foam Multi-purpose Cleaner",
+      "image": "/images/uploads/zealer-fire-2-.jpg",
+      "name_en": " Zealer Fire Hyper Foam Multi-purpose Cleaner"
     },
     {
-      "name": "Rofa",
-      "name_en": "Rofa",
-      "desc": "معطر جو",
-      "desc_en": "Air Freshener",
-      "price": 0,
-      "sale": 0,
       "best": false,
-      "visible": true
+      "sale": 0,
+      "price": 0,
+      "name": "روفا معطر جو",
+      "desc": "",
+      "visible": true,
+      "desc_en": "",
+      "image": "/images/uploads/rofa.jpg",
+      "name_en": "Rofa Air Freshener"
     },
     {
       "name": "Derv",
