@@ -114,12 +114,12 @@
       "best": false,
       "sale": 0,
       "price": 0,
-      "name": "روفي",
-      "desc": "منعم ومكيّف للأقمشة",
+      "name": "روفي منعم ومعطرللأقمشة",
+      "desc": "",
       "visible": true,
-      "desc_en": "Fabric Softener & Conditioner",
+      "desc_en": "",
       "image": "/images/uploads/rvee.jpg",
-      "name_en": "Rovee"
+      "name_en": "Rovee Fabric Softener & Conditioner"
     },
     {
       "name": "Saff",
