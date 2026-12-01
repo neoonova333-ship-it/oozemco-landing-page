@@ -6,14 +6,15 @@
       "visible": true,
       "items": [
         {
-          "name": "فونكس آيس",
-          "name_en": "VonyxIce",
-          "desc": "",
-          "desc_en": "",
-          "price": 163,
-          "sale": 150,
           "best": false,
-          "visible": true
+          "sale": 150,
+          "price": 163,
+          "name": "فونكس آيس",
+          "desc": "",
+          "visible": true,
+          "desc_en": "",
+          "image": "/images/uploads/vonyxice-0.png",
+          "name_en": "VonyxIce"
         },
         {
           "name": "آيس كان",
