@@ -7,8 +7,8 @@
       "items": [
         {
           "best": false,
-          "sale": 150,
-          "price": 163,
+          "sale": 173,
+          "price": 193,
           "name": "فونكس آيس",
           "desc": "",
           "visible": true,
@@ -18,8 +18,8 @@
         },
         {
           "best": false,
-          "sale": 150,
-          "price": 163,
+          "sale": 149,
+          "price": 169,
           "name": "آيس كان",
           "desc": "",
           "visible": true,
@@ -29,8 +29,8 @@
         },
         {
           "best": false,
-          "sale": 150,
-          "price": 163,
+          "sale": 149,
+          "price": 169,
           "name": "لافلفي",
           "desc": "",
           "visible": true,
@@ -40,8 +40,8 @@
         },
         {
           "best": false,
-          "sale": 150,
-          "price": 163,
+          "sale": 173,
+          "price": 193,
           "name": "فيني",
           "desc": "",
           "visible": true,
