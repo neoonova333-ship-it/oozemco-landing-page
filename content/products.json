@@ -187,25 +187,25 @@
       "price": 0,
       "sale": 0,
       "best": false,
-      "visible": true
+      "visible": false
     },
     {
       "name": "منتج جديد قريباً",
       "price": 0,
       "sale": 0,
       "best": false,
-      "visible": true
+      "visible": false
     },
     {
       "name": "منتج جديد قريباً",
       "price": 0,
       "sale": 0,
       "best": false,
-      "visible": true
+      "visible": false
     }
   ],
   "auto_promo": {
-    "on": false,
+    "on": true,
     "text": "قريبا",
     "text_en": "Soon"
   }
