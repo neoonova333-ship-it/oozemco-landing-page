@@ -75,7 +75,7 @@
       "price": 183,
       "name": "روفل باور جل أوتوماتيك نضارة آسرة",
       "desc": " جل أوتوماتيك مركّز بقوة تنظيف عالية للأبيض والألوان - عبوة 2 لتر واحدة تعادل 4 كجم من المسحوق",
-      "visible": true,
+      "visible": false,
       "desc_en": " A concentrated Automatic power gel for whites and colors - One 2 L bottle equals 4 kg of Powder",
       "image": "/images/uploads/rovell-automatic-power-gel.jpg",
       "name_en": "Rovell Automatic Power Gel Catchy Freshness"
@@ -86,7 +86,7 @@
       "price": 183,
       "name": "روفل باور جل للملابس السوداء والداكنة – شرقي",
       "desc": " اوتوماتيك وفوق اوتوماتيك - عبوة 2 لتر تعادل 4 كجم مسحوق",
-      "visible": true,
+      "visible": false,
       "desc_en": "Automatic &Top load machines - one 2 L bottle equals 4 kg of powder",
       "image": "/images/uploads/rovell-dark-7.jpg",
       "name_en": "Rovell Power Gel Dark Garments – Oriental"
@@ -97,7 +97,7 @@
       "price": 183,
       "name": "روفل باور جل فوق أوتوماتيك نضارة الشرق",
       "desc": "عطرشرقي دافئ يمنح ملابسك البيضاء والملونة نظافة فائقة - فوق أوتوماتيك والغسالات العادية - عبوة 2 لتر تعادل 4 كجم مسحوق.",
-      "visible": true,
+      "visible": false,
       "desc_en": "A warm oriental fragrance that leaves whites and colors ultra clean - Top load and regular washing machines - One 2 L bottle equals 4 kg of powder.",
       "image": "/images/uploads/rovell-oriental-fresheness.jpg",
       "name_en": "Rovell Power Gel Oriental Freshness"
@@ -108,7 +108,7 @@
       "price": 183,
       "name": "روفل باور جل فوق أوتوماتيك  نضارة اللافندر",
       "desc": "عبير اللافندر الهادئ مع قوة تنظيف عالية للأبيض والألوان - فوق أوتوماتيك والغسالات العادية - عبوة 2 لتر تعادل 4 كجم مسحوق.",
-      "visible": true,
+      "visible": false,
       "desc_en": "A calming lavender fragrance with high cleaning power for whites and colors - Top load and regular washing machines - One 2 L bottle equals 4 kg of powder.",
       "image": "/images/uploads/rovell-lavender.jpg",
       "name_en": "Rovell Power Gel Lavender Freshness"
@@ -119,7 +119,7 @@
       "price": 0,
       "name": "روفي منعم ومعطرللأقمشة",
       "desc": "",
-      "visible": true,
+      "visible": false,
       "desc_en": "",
       "image": "/images/uploads/rvee.jpg",
       "name_en": "Rovee Fabric Softener & Conditioner"
@@ -130,7 +130,7 @@
       "price": 0,
       "name": "روفا معطر جو",
       "desc": "",
-      "visible": true,
+      "visible": false,
       "desc_en": "",
       "image": "/images/uploads/rofa.jpg",
       "name_en": "Rofa Air Freshener"
@@ -141,14 +141,14 @@
       "price": 0,
       "name": "صاف الترا باور سائل غسيل الأطباق",
       "desc": "",
-      "visible": true,
+      "visible": false,
       "desc_en": "",
       "image": "/images/uploads/saff-ultra-power.jpg",
       "name_en": " Saff Ultra Power Dishwashing Liquid"
     },
     {
       "best": false,
-      "visible": true,
+      "visible": false,
       "name": "صاف سائل غسيل الأطباق  للبشره الحساسه",
       "name_en": "Saff  Sensitive skin",
       "price": 55,
@@ -160,7 +160,7 @@
       "price": 0,
       "name": "زيلر فاير منظف متعدد الاستخدامات برغوة مكثفة",
       "desc": "منظف متعدد الاستخدامات برغوة مكثفة",
-      "visible": true,
+      "visible": false,
       "desc_en": "Hyper Foam Multi-purpose Cleaner",
       "image": "/images/uploads/zealer-fire-2-.jpg",
       "name_en": " Zealer Fire Hyper Foam Multi-purpose Cleaner"
@@ -173,13 +173,13 @@
       "price": 0,
       "sale": 0,
       "best": false,
-      "visible": true
+      "visible": false
     }
   ],
   "hygiene_promo": {
-    "on": false,
-    "text": "",
-    "text_en": ""
+    "on": true,
+    "text": "قريبا",
+    "text_en": "Soon"
   },
   "auto": [
     {
@@ -206,7 +206,7 @@
   ],
   "auto_promo": {
     "on": false,
-    "text": "",
-    "text_en": ""
+    "text": "قريبا",
+    "text_en": "Soon"
   }
 }
